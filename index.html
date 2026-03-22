@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Velvet Touch | Luxury Salon</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Velvet Touch<span>.</span></a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="experience.html">Experience</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="stories.html">Stories</a></li>
+                </ul>
+            </nav>
+            <a href="book.html" class="btn btn-primary nav-btn">Book Now</a>
+            <div class="menu-toggle"><i class="fas fa-bars"></i></div>
+        </div>
+    </header>
+
+    <!-- Main Content wrapped for seamless transitions -->
+    <main class="page-transition">
+        
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-bg parallax-bg" data-speed="0.5"></div>
+            <div class="hero-overlay"></div>
+            <div class="container hero-content">
+                <h1 class="reveal-up active">Elevate Your Style. <br>Redefine <em>Confidence.</em></h1>
+                <p class="reveal-up active" style="transition-delay: 0.1s">Luxury grooming crafted for modern elegance.</p>
+                <div class="mt-4 reveal-up active" style="transition-delay: 0.2s">
+                    <a href="book.html" class="btn btn-primary btn-lg">Book Appointment</a>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <span>Discover</span><i class="fas fa-chevron-down"></i>
+            </div>
+        </section>
+
+        <!-- Services Preview -->
+        <section class="section-padding bg-soft">
+            <div class="container text-center">
+                <span class="eyebrow reveal-up">Offerings</span>
+                <h2 class="reveal-up">Signature Services</h2>
+                <div class="divider mx-auto mb-2 reveal-up"></div>
+                <p class="reveal-up mb-4" style="max-width: 600px; margin: 20px auto 40px;">From precision cut styling to restorative skin therapies, experience elegance curated for you.</p>
+                <a href="services.html" class="btn btn-outline reveal-up">View All Services</a>
+            </div>
+        </section>
+
+        <!-- Experience Preview -->
+        <section class="section-padding">
+            <div class="container text-center">
+                <span class="eyebrow reveal-up">Process</span>
+                <h2 class="reveal-up">A Journey to Elegance</h2>
+                <div class="divider mx-auto mb-2 reveal-up"></div>
+                <p class="reveal-up mb-4" style="max-width: 600px; margin: 20px auto 40px;">Step into a world of exquisite care, personalized consultations, and radiant results.</p>
+                <a href="experience.html" class="btn btn-outline reveal-up">Discover Our Journey</a>
+            </div>
+        </section>
+
+        <!-- Gallery Preview -->
+        <section class="section-padding bg-soft">
+            <div class="container text-center">
+                <span class="eyebrow reveal-up">Portfolio</span>
+                <h2 class="reveal-up">The Art of Beauty</h2>
+                <div class="divider mx-auto mb-2 reveal-up"></div>
+                <div class="gallery-grid mt-4 mb-4">
+                    <div class="gallery-item block-tall reveal-up"><img src="images/service_hair.png" alt="Hair"></div>
+                    <div class="gallery-item reveal-up" style="transition-delay: 0.1s;"><img src="images/service_skin.png" alt="Skin"></div>
+                    <div class="gallery-item block-wide reveal-up" style="transition-delay: 0.2s;"><img src="images/hero.png" alt="Interior" style="object-position: center;"></div>
+                </div>
+                <a href="gallery.html" class="btn btn-primary mt-4 reveal-up">View Full Gallery</a>
+            </div>
+        </section>
+        
+        <!-- Final CTA -->
+        <section class="final-cta">
+            <div class="container reveal-up">
+                <h2>Your transformation <br><em>starts here.</em></h2>
+                <a href="book.html" class="btn btn-primary btn-lg mt-4">Reserve Your Slot</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="index.html" class="logo">Velvet Touch<span>.</span></a>
+                <p>The pinnacle of luxury grooming and elegant beauty experiences.</p>
+            </div>
+            <div class="footer-contact">
+                <h4>Visit Us</h4>
+                <p>123 Luxury Avenue,<br>Banjara Hills, Hyderabad 500034</p>
+                <p class="mt-2">+91 90000 12345</p>
+            </div>
+            <div class="footer-social">
+                <h4>Connect</h4>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; 2026 Velvet Touch. All rights reserved.</p>
+            <div class="legal-links">
+                <a href="#">Privacy</a> <a href="#">Terms</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
